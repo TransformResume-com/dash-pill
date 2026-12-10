@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/dash-pill?ref=github)
 
-![Dash Pill template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a212ed-b5a2-7336-8651-8520514f8f6a/1796160769138.webp)
+![Dash Pill](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a212ed-b5a2-7336-8651-8520514f8f6a/1796160769138.webp)
 
 [Download the sample PDF](dash-pill.pdf)
 
